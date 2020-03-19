@@ -1,5 +1,4 @@
-# # # # # ## 
-***
+
 CentOS-7 Web平台搭建-LNMP（集成redis模块）
 一.环境准备和配置yum源
 OS:CentOS Linux release 7.7.1908 (Core)
@@ -204,6 +203,8 @@ masterauth <masterpassword>
 redis数据持久化
 vim /usr/local/redis/etc/redis.conf
 appendonly yes
+***
+
 ***
 
 ***
